@@ -94,8 +94,8 @@ ln -s ~/dotfiles/kitty/ ~/.config/
 ln -s ~/dotfiles/nvim/ ~/.config/
 ```
 
-### tint2
+### polybar
 
 ```bash
-ln -s ~/dotfiles/tint2/ ~/.config/
+ln -s ~/dotfiles/polybar/ ~/.config/
 ```
