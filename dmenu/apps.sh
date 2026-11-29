@@ -1,4 +1,4 @@
-APPS=("VS CODE" "BRAVE" "FIREFOX" "DBEAVER" "KITTY" "WPS OFFICE" "THUNAR FM" "PAVUCONTROL")
+APPS=("VS CODE" "BRAVE" "FIREFOX" "DBEAVER" "KITTY" "WPS OFFICE" "KEEPASSXC" "THUNAR FM" "PAVUCONTROL" "NETBEANS")
 N=${#APPS[@]}
 
 for ((i=0; i<N; i++)) do
@@ -17,5 +17,7 @@ case $LAUNCHER in
    "THUNAR FM" ) thunar;;
    "PAVUCONTROL") pavucontrol;;
    "FIREFOX") firefox;;
+   "NETBEANS") netbeans;;
+   "KEEPASSXC") keepassxc;;
    *) exit 1;;
 esac
